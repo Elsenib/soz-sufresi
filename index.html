@@ -82,6 +82,7 @@ button.pill{color:#fff}
 @keyframes pulse2{50%{box-shadow:0 0 0 9px rgba(233,185,73,.12)}}
 .st2 b{font:800 14px/1.05 'Barlow Condensed'}.st2 small{font-size:11px;color:var(--muted)}
 .st2.cur b{color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 12px}.chips i{font:800 12px Nunito;font-style:normal;padding:3px 9px;border-radius:10px;background:rgba(229,72,77,.18);border:1px solid rgba(229,72,77,.5);color:#ffc9c9}
 .curm{display:flex;gap:12px;align-items:center;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:#d6e4ee}
 .curm .rw{display:flex;gap:10px;margin-left:auto;font:800 15px 'Barlow Condensed';white-space:nowrap}.curm .rw span{display:flex;align-items:center;gap:3px}.curm .rw svg{width:16px;height:16px}
 .dots{display:flex;justify-content:center;gap:6px;margin-bottom:10px}.dots i{width:7px;height:7px;border-radius:50%;background:#2d5a7e}.dots i.on{background:var(--gold)}
@@ -297,6 +298,23 @@ const PIC={
  qatar:'<rect x="8" y="10" width="26" height="24" rx="4" fill="#2c6fc9" stroke="#1e3a8a" stroke-width="2"/><rect x="12" y="14" width="18" height="8" rx="1" fill="#cde7ff"/><rect x="34" y="20" width="6" height="14" fill="#1e3a8a"/><circle cx="15" cy="36" r="4" fill="#1f2937"/><circle cx="28" cy="36" r="4" fill="#1f2937"/><path d="M4 42h40" stroke="#6b7280" stroke-width="2.4"/>',
  helikopter:'<path d="M6 10h34M23 10v6" stroke="#1f2937" stroke-width="2.6" stroke-linecap="round"/><path d="M10 26c0-6 5-10 13-10s12 4 12 9-4 9-12 9H18c-5 0-8-3-8-8z" fill="#22c55e" stroke="#15803d" stroke-width="2"/><path d="M33 24h9l2-4" stroke="#15803d" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 24c0-3 3-5 6-5v6z" fill="#cde7ff"/><path d="M14 39h18M18 34v5M28 34v5" stroke="#1f2937" stroke-width="2.4" stroke-linecap="round"/>',
  raket:'<path d="M24 4c6 5 8 13 8 22v8H16v-8c0-9 2-17 8-22z" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/><circle cx="24" cy="18" r="4" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.5"/><path d="M16 26l-6 8v4l6-4zM32 26l6 8v4l-6-4z" fill="#e5484d" stroke="#9f1d24" stroke-width="1.5"/><path d="M19 34c0 5 2 8 5 10 3-2 5-5 5-10z" fill="#f59e0b"/>'};
+Object.assign(PIC,{
+ caynik:'<path d="M12 22c0-6 5-9 12-9s12 3 12 9v8c0 6-5 10-12 10s-12-4-12-10z" fill="#c0392b" stroke="#7f1d1d" stroke-width="2"/><path d="M36 22l7-5v4l-6 7" fill="#c0392b" stroke="#7f1d1d" stroke-width="2" stroke-linejoin="round"/><path d="M12 22c-6 0-7 10 0 11" fill="none" stroke="#7f1d1d" stroke-width="3"/><ellipse cx="24" cy="13" rx="8" ry="2.5" fill="#e9b949" stroke="#7a5410" stroke-width="1.5"/><circle cx="24" cy="9" r="2.5" fill="#e9b949" stroke="#7a5410" stroke-width="1.5"/><path d="M17 24c0 4 3 7 7 7" fill="none" stroke="#fff" stroke-width="2" opacity=".5"/>',
+ stekan:'<path d="M17 8h14c0 6-4 9-4 15s5 7 5 12c0 3-3 5-8 5s-8-2-8-5c0-5 5-6 5-12s-4-9-4-15z" fill="rgba(200,230,255,.5)" stroke="#5b7a99" stroke-width="2"/><path d="M19.5 16h9c-1 3-2.5 4.5-2.5 7s4.5 5 4.5 10c0 2-2.5 3.5-6.5 3.5s-6.5-1.5-6.5-3.5c0-5 4.5-7 4.5-10s-1.5-4-2.5-7z" fill="#b5401f"/><ellipse cx="24" cy="42" rx="13" ry="3" fill="#e9b949" stroke="#7a5410" stroke-width="1.5"/>',
+ qasiq:'<ellipse cx="17" cy="15" rx="8" ry="10" transform="rotate(-35 17 15)" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/><path d="M22 21l18 19" stroke="#64748b" stroke-width="5" stroke-linecap="round"/><path d="M22 21l18 19" stroke="#cbd5e1" stroke-width="2.4" stroke-linecap="round"/>',
+ cengel:'<path d="M12 5v10a6 6 0 0 0 12 0V5M18 5v10" fill="none" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/><path d="M18 21v22" stroke="#64748b" stroke-width="5" stroke-linecap="round"/><path d="M18 21v22" stroke="#cbd5e1" stroke-width="2.4" stroke-linecap="round"/>',
+ bicaq:'<path d="M14 6c8 2 10 12 10 20H14z" fill="#e2e8f0" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/><rect x="13" y="26" width="9" height="17" rx="3" fill="#7c4a24" stroke="#4a2a12" stroke-width="1.6"/>',
+ qazan:'<path d="M9 20h30v14a6 6 0 0 1-6 6H15a6 6 0 0 1-6-6z" fill="#64748b" stroke="#334155" stroke-width="2"/><path d="M9 24H4M39 24h5" stroke="#334155" stroke-width="3.4" stroke-linecap="round"/><path d="M8 20c0-4 7-7 16-7s16 3 16 7z" fill="#94a3b8" stroke="#334155" stroke-width="2"/><circle cx="24" cy="11" r="2.5" fill="#334155"/>',
+ tava:'<circle cx="20" cy="24" r="14" fill="#334155" stroke="#0f172a" stroke-width="2"/><circle cx="20" cy="24" r="10" fill="#475569"/><path d="M33 24h12" stroke="#7c4a24" stroke-width="5" stroke-linecap="round"/><path d="M15 19c2-2 4-3 7-3" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round"/>',
+ bosqab:'<circle cx="24" cy="24" r="18" fill="#f8fafc" stroke="#2c5fb3" stroke-width="2"/><circle cx="24" cy="24" r="11" fill="none" stroke="#2c5fb3" stroke-width="1.6"/><g fill="#2c5fb3"><circle cx="24" cy="8.5" r="1.4"/><circle cx="24" cy="39.5" r="1.4"/><circle cx="8.5" cy="24" r="1.4"/><circle cx="39.5" cy="24" r="1.4"/></g>',
+ lampa:'<path d="M24 5a12 12 0 0 0-7 21.7c1.4 1.2 2 2.6 2 4.3h10c0-1.7.6-3.1 2-4.3A12 12 0 0 0 24 5z" fill="#fde047" stroke="#a16207" stroke-width="2"/><rect x="19" y="32" width="10" height="7" rx="1.5" fill="#94a3b8" stroke="#475569" stroke-width="1.6"/><path d="M21 42h6" stroke="#475569" stroke-width="2.4" stroke-linecap="round"/><path d="M19 15c1-3 3-4 5-4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>',
+ saat:'<circle cx="24" cy="24" r="17" fill="#fff" stroke="#b5332e" stroke-width="3"/><path d="M24 13v11l7 5" stroke="#1f2937" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="24" r="1.8" fill="#1f2937"/>',
+ acar:'<circle cx="15" cy="24" r="8" fill="none" stroke="#c48e22" stroke-width="4"/><path d="M23 24h19M36 24v6M41 24v5" stroke="#c48e22" stroke-width="4" stroke-linecap="round"/>',
+ telefon:'<rect x="14" y="5" width="20" height="38" rx="4" fill="#1f2937" stroke="#0f172a" stroke-width="2"/><rect x="16.5" y="9" width="15" height="27" rx="1.5" fill="#60a5fa"/><circle cx="24" cy="39.5" r="1.6" fill="#94a3b8"/>',
+ kitab:'<path d="M24 12c-5-4-12-4-18-2v28c6-2 13-2 18 2 5-4 12-4 18-2V10c-6-2-13-2-18 2z" fill="#fff" stroke="#7a5410" stroke-width="2" stroke-linejoin="round"/><path d="M24 12v28" stroke="#7a5410" stroke-width="2"/><path d="M10 17h9M10 22h9M29 17h9M29 22h9" stroke="#c9b48a" stroke-width="1.6"/>',
+ qayci:'<circle cx="13" cy="35" r="6" fill="none" stroke="#e5484d" stroke-width="3.4"/><circle cx="35" cy="35" r="6" fill="none" stroke="#e5484d" stroke-width="3.4"/><path d="M17 31L32 6M31 31L16 6" stroke="#64748b" stroke-width="3.4" stroke-linecap="round"/><circle cx="24" cy="19" r="1.6" fill="#1f2937"/>',
+ cetir:'<path d="M5 24a19 19 0 0 1 38 0c-3-2-6-2-9.5 0-3-2-6.5-2-9.5 0-3-2-6.5-2-9.5 0-3.5-2-6.5-2-9.5 0z" fill="#8e44ad" stroke="#5b2470" stroke-width="2" stroke-linejoin="round"/><path d="M24 5v32a4 4 0 0 1-8 0" fill="none" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>',
+ eynek:'<circle cx="14" cy="26" r="8" fill="rgba(147,197,253,.5)" stroke="#1f2937" stroke-width="3"/><circle cx="34" cy="26" r="8" fill="rgba(147,197,253,.5)" stroke="#1f2937" stroke-width="3"/><path d="M22 25c1-2 3-2 4 0M6 24L3 18M42 24l3-6" stroke="#1f2937" stroke-width="3" fill="none" stroke-linecap="round"/>'});
 const POOL=[
  ['Şəhərlər',['Bakı','Gəncə','Şəki','Quba','Lənkəran','Şamaxı','Naxçıvan','Qəbələ']],
  ['Milli yeməklər',['Plov','Dolma','Düşbərə','Qutab','Kükü','Dovğa','Piti','Lülə kabab']],
@@ -315,8 +333,30 @@ const POOL=[
  ['Hava',[['gunes','Günəş'],['bulud','Bulud'],['yagis','Yağış'],['qar','Qar'],['ildirim','İldırım'],['qursaq','Göy qurşağı'],['ay','Ay'],['kulek','Külək']],'pic'],
  ['Formalar',[['daire','Dairə'],['kvadrat','Kvadrat'],['ucbucaq','Üçbucaq'],['urek','Ürək'],['ulduz','Ulduz'],['romb','Romb'],['altibucaq','Altıbucaq'],['ox','Ox']],'pic'],
  ['Meyvələr',[['alma','Alma'],['armud','Armud'],['gilas','Gilas'],['uzum','Üzüm'],['nar','Nar'],['limon','Limon'],['banan','Banan'],['qarpiz','Qarpız']],'pic','Meyvələr'],
- ['Nəqliyyat',[['masin','Maşın'],['avtobus','Avtobus'],['teyyare','Təyyarə'],['gemi','Gəmi'],['velosiped','Velosiped'],['qatar','Qatar'],['helikopter','Helikopter'],['raket','Raket']],'pic','Nəqliyyat']];
-const CC=['#b5332e','#1e8a6e','#2c5fb3','#b7791f','#7b3fa0','#0f8a9c','#b0446e','#4d7a1f','#c0582a','#3d5a8a','#8a6a16','#5a3fa0','#2f7d4f','#a13d63','#2a7fb8','#c2410c','#be123c','#0e7490'];
+ ['Nəqliyyat',[['masin','Maşın'],['avtobus','Avtobus'],['teyyare','Təyyarə'],['gemi','Gəmi'],['velosiped','Velosiped'],['qatar','Qatar'],['helikopter','Helikopter'],['raket','Raket']],'pic','Nəqliyyat'],
+ ['Ağaclar',['Palıd','Çinar','Söyüd','Qovaq','Sərv','Fıstıq','Qoz','Ardıc']],
+ ['Çiçəklər',['Lalə','Qızılgül','Nərgiz','Bənövşə','Xarıbülbül','Yasəmən','Çobanyastığı','Zanbaq']],
+ ['Quşlar',['Bülbül','Qarğa','Sərçə','Göyərçin','Durna','Bayquş','Tutuquşu','Qaranquş']],
+ ['Dəniz canlıları',['Nərə','Delfin','Balina','Ahtapot','Krab','Meduza','Suiti','Köpəkbalığı']],
+ ['Bədən üzvləri',['Göz','Qulaq','Burun','Dil','Dirsək','Diz','Barmaq','Çiyin']],
+ ['Kimyəvi elementlər',['Dəmir','Mis','Gümüş','Oksigen','Hidrogen','Karbon','Azot','Qurğuşun']],
+ ['Mətbəx əşyaları',[['caynik','Çaynik'],['stekan','Stəkan'],['qasiq','Qaşıq'],['cengel','Çəngəl'],['bicaq','Bıçaq'],['qazan','Qazan'],['tava','Tava'],['bosqab','Boşqab']],'pic'],
+ ['Ölkələr',['Türkiyə','Gürcüstan','İtaliya','Yaponiya','Misir','Braziliya','Kanada','Hindistan']],
+ ['Paytaxtlar',['Paris','London','Roma','Tokio','Ankara','Berlin','Madrid','Qahirə']],
+ ['Dillər',['İngilis','Fransız','Alman','Ərəb','Çin','Rus','İspan','Fars']],
+ ['Musiqi janrları',['Muğam','Caz','Rok','Pop','Rep','Opera','Simfoniya','Bluz']],
+ ['Ədəbi janrlar',['Roman','Hekayə','Şeir','Dastan','Nağıl','Poema','Pyes','Bayatı']],
+ ['Usta alətləri',['Çəkic','Mişar','Mismar','Burğu','Kəlbətin','Rəndə','Vintaçan','Balta']],
+ ['Ev əşyaları',[['lampa','Lampa'],['saat','Saat'],['acar','Açar'],['telefon','Telefon'],['kitab','Kitab'],['qayci','Qayçı'],['cetir','Çətir'],['eynek','Eynək']],'pic'],
+ ['Ailə',['Ana','Ata','Baba','Nənə','Bacı','Qardaş','Əmi','Xala']],
+ ['Tərəvəzlər',['Pomidor','Xiyar','Badımcan','Kartof','Soğan','Sarımsaq','Kələm','Bibər']],
+ ['Mebel',['Divan','Şkaf','Çarpayı','Kreslo','Rəf','Komod','Güzgü','Pəncərə']],
+ ['Aylar',['Yanvar','Fevral','Mart','Aprel','May','İyun','İyul','Avqust']],
+ ['Ədədlər',['Bir','İki','Üç','Dörd','Beş','Altı','Yeddi','Səkkiz']],
+ ['Dəftərxana',['Qələm','Dəftər','Pozan','Xətkeş','Pərgar','Yapışqan','Kağız','Karandaş']]];
+const PACKS=[{n:'Ana süfrə',ids:[...Array(18).keys()]},{n:'Təbiət',ids:[18,19,20,21,22,23,24]},{n:'Dünya',ids:[25,26,27,28,29]},{n:'Ev',ids:[30,31,32,33,34,35,36,37]}];
+const packOf=r=>r<=PACKS.length?PACKS[r-1]:{n:'Qarışıq',ids:[...POOL.keys()]};
+const CC0=['#b5332e','#1e8a6e','#2c5fb3','#b7791f','#7b3fa0','#0f8a9c','#b0446e','#4d7a1f','#c0582a','#3d5a8a','#8a6a16','#5a3fa0','#2f7d4f','#a13d63','#2a7fb8','#c2410c','#be123c','#0e7490'];const CC=i=>CC0[i%CC0.length];
 const MODES=[
  {n:'Çay süfrəsi',d:'Asan',K:3,nw:4,j:1,mv:1.55,coin:20,key:1,pc:1,col:'#2fa36b',info:'3 kateqoriya, 4 söz. Rahat başlanğıc.'},
  {n:'Toy süfrəsi',d:'Orta',K:4,nw:5,j:1,mv:1.32,coin:35,key:1,pc:2,col:'#2c6fc9',info:'4 kateqoriya, 5 söz. Planlamaq lazımdır.'},
@@ -388,7 +428,7 @@ function render(){tourCheck();const r=resBar();$('res').innerHTML=r;document.que
  if(cur==='sHome')renderHome();else if(cur==='sChest')renderChest();else if(cur==='sTour')renderTour();else if(cur==='sProf'&&document.activeElement?.id!=='nameIn')renderProf()}
 let homeBuilt=false;
 const EMB=[`<svg viewBox="0 0 32 32"><path d="M8 14h14v8a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6z" fill="#fff"/><path d="M22 16h2a3 3 0 0 1 0 6h-2" fill="none" stroke="#fff" stroke-width="2"/><path d="M13 6c-2 2 2 3 0 5M17 6c-2 2 2 3 0 5" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".8"/></svg>`, `<svg viewBox="0 0 32 32"><circle cx="16" cy="19" r="8.5" fill="none" stroke="#fff" stroke-width="3"/><path d="M12 6h8l2 4-6 4-6-4z" fill="#fff"/></svg>`, `<svg viewBox="0 0 32 32"><path d="M5 28V12h4v3h3v-3h4v3h3v-3h4v3h3v-3h1v16z" fill="#fff"/><path d="M13 28v-6a3 3 0 0 1 6 0v6" fill="rgba(0,0,0,.35)"/></svg>`, `<svg viewBox="0 0 32 32"><path d="M4 24 3 9l8 6 5-9 5 9 8-6-1 15z" fill="#fff"/><path d="M4 27h24" stroke="#fff" stroke-width="2.4"/></svg>`];
-const roundMv=()=>Math.max(.82,1-.035*(SV.round-1)),roundBonus=()=>1+.2*(SV.round-1);
+const RMV=[1,1.04];const roundMv=()=>Math.max(.85,1-.05*(SV.round-1)),roundBonus=()=>1+.25*(SV.round-1);
 function renderHome(){const b=$('homeBody');
  if(!homeBuilt){homeBuilt=true;const ex=[[0,'Şairlər','c'],[1,'Füzuli',''],[2,'','b'],[3,'Natəvan',''],[4,'Nizami','']];
   b.innerHTML=`<div class="hero">${[[14,22,0],[82,18,.8],[24,64,1.6],[76,58,.4],[50,8,1.2],[90,46,2]].map(([x,y,d])=>`<i class="spark" style="left:${x}%;top:${y}%;animation-delay:${d}s"></i>`).join('')}<div class="rug"></div><div class="fan">${ex.map(([i,t,c])=>`<i class="${c}" style="--cc:#2c5fb3;transform:rotate(${(i-2)*13}deg);animation-delay:${i*.25}s">${esc(t)}</i>`).join('')}</div></div>
@@ -398,9 +438,9 @@ function renderHome(){const b=$('homeBody');
   $('bPlay').onclick=()=>{audio();if(!canPlay()){toast('Can yoxdur. Gözlə və ya Xəzinədən al.');return}sfx('tap');startGame(SV.stage)};
   b.addEventListener('click',e=>{const a=e.target.closest('[data-a]')?.dataset.a;if(a==='tour')go('sTour');else if(a==='chest')go('sChest')});
   }
- const st=SV.stage,mm=MODES[st],rb=roundBonus();$('path').innerHTML=`<div class="ph"><b>Dövrə ${SV.round}</b><span>${SV.round>1?'Çətinlik +'+Math.round((1-roundMv())*100)+'% · mükafat +'+Math.round((rb-1)*100)+'%':'Şah süfrəsini keç, yeni dövrə başlasın'}</span></div>
+ const st=SV.stage,mm=MODES[st],rb=roundBonus();$('path').innerHTML=`<div class="ph"><b>Dövrə ${SV.round}</b><span>Dəstə: <b style="color:var(--gold)">${packOf(SV.round).n}</b>${SV.round>1?' · mükafat +'+Math.round((rb-1)*100)+'%':''}</span></div>${SV.round>1?`<div class="chips">${SV.round>=2?'<i>+1 kateqoriya</i>':''}${SV.round>=3?'<i>+1 söz</i>':''}<i>−${Math.round((1-roundMv())*100)}% gediş</i></div>`:''}
   <div class="steps"><div class="fill" style="width:${st*25}%"></div>${MODES.map((x,i)=>`<div class="st2 ${i<st?'done':i===st?'cur':''}" style="--sc:${x.col}"><i>${i<st?'<svg viewBox="0 0 24 24" style="width:55%"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>':EMB[i]}</i><b>${x.n}</b><small>${x.d}</small></div>`).join('')}</div>
-  <div class="curm"><span>${mm.info}</span><div class="rw"><span>${IC.coin}${Math.round(mm.coin*rb)}+</span><span>${IC.key}${mm.key}</span><span>${IC.buta}${mm.pc}+</span></div></div>`;
+  <div class="curm"><span>${SV.round>1?'Bu dövrədə daha çox kart, daha az gediş.':mm.info}</span><div class="rw"><span>${IC.coin}${Math.round(mm.coin*rb)}+</span><span>${IC.key}${mm.key}</span><span>${IC.buta}${mm.pc}+</span></div></div>`;
  const p=$('bPlay');p.disabled=!canPlay();p.innerHTML=canPlay()?`Oyna<small>${MODES[SV.stage].n} · ${MODES[SV.stage].d}${infOn()?' · sonsuz can':''}</small>`:`Can yoxdur<small>Növbəti can: ${fmt(LIFE_MS-(now()-SV.lifeT))}</small>`;
  let can=-1;CHESTS.forEach((c,i)=>{if(SV.keys>=c.k)can=i});
  $('banners').innerHTML=`<button class="banner" data-a="tour">${IC.cup}<div><b>Buta yarışı</b><span>${SV.tour.pts} buta · yerin: ${myRank()} · ${fmt(HOUR-now()%HOUR)} qalıb</span><div class="pb"><i style="width:${(now()%HOUR)/HOUR*100}%"></i></div></div><span class="go">Bax ›</span></button>
@@ -453,9 +493,10 @@ function pendingCheck(){if(!SV.pend||!$('ov').hidden)return false;const{rank,pts
 /* ---------- game ---------- */
 let POS={},C={},S=null,cats=[],els={},geo={},drag=null,busy=false,ac=null,MI=0;
 function startGame(mi){MI=mi;const m=MODES[mi];
- const rec=new Set(SV.recent||[]);const fresh=shuf([...POOL.keys()].filter(i=>!rec.has(i))),old=shuf([...POOL.keys()].filter(i=>rec.has(i)));const pick=[],grp=new Set();for(const i of[...fresh,...old]){const g=POOL[i][3]||POOL[i][0];if(grp.has(g))continue;grp.add(g);pick.push(i);if(pick.length>=m.K)break}
+ const pk=packOf(SV.round).ids,rec=new Set(SV.recent||[]),K=Math.min(7,m.K+(SV.round>=2?1:0)+(SV.round>=4&&mi===0?1:0)),NW=Math.min(8,m.nw+(SV.round>=3&&mi<3?1:0));
+ const inP=i=>pk.includes(i),fresh=[...shuf(pk.filter(i=>!rec.has(i))),...shuf(pk.filter(i=>rec.has(i)))],old=shuf([...POOL.keys()].filter(i=>!inP(i)));const pick=[],grp=new Set();for(const i of[...fresh,...old]){const g=POOL[i][3]||POOL[i][0];if(grp.has(g))continue;grp.add(g);pick.push(i);if(pick.length>=K)break}
  SV.recent=[...pick,...(SV.recent||[])].slice(0,9);save();
- cats=pick.map(pi=>({name:POOL[pi][0],col:CC[pi],pic:POOL[pi][2]==='pic',words:shuf([...POOL[pi][1]]).slice(0,m.nw),n:m.nw}));
+ cats=pick.map(pi=>({name:POOL[pi][0],col:CC(pi),pic:POOL[pi][2]==='pic',words:shuf([...POOL[pi][1]]).slice(0,NW),n:NW}));
  C={};let id=0;const all=[];
  cats.forEach((ct,ci)=>{C[id]={id,t:'cat',c:ci};all.push(id++);for(const w of ct.words){C[id]=Array.isArray(w)?{id,t:'w',c:ci,txt:w[1],pic:w[0]}:{id,t:'w',c:ci,txt:w};all.push(id++)}});
  for(let j=0;j<m.j;j++){C[id]={id,t:'j',c:-1};all.push(id++)}
@@ -463,7 +504,7 @@ function startGame(mi){MI=mi;const m=MODES[mi];
  const nt=Math.ceil(all.length*.6),cols=[[],[],[],[]];for(let i=0;i<nt;i++)cols[i%4].push(all[i]);const stock=all.slice(nt);
  if(!cols.some(cl=>C[cl[cl.length-1]].t==='cat')){const cid=all.find(x=>C[x].t==='cat');for(const cl of cols){const p=cl.indexOf(cid);if(p>=0)cl.splice(p,1)}const sp=stock.indexOf(cid);if(sp>=0)stock.splice(sp,1);cols[Math.random()*4|0].push(cid)}
  const up={};for(const cl of cols)if(cl.length)up[cl[cl.length-1]]=1;
- S={cols,stock,waste:[],found:[0,1,2,3].map(()=>({c:-1,ids:[]})),up,moves:Math.round(all.length*m.mv*roundMv()+6),max:0,done:0,hist:[],over:false};S.max=S.moves;
+ S={cols,stock,waste:[],found:[0,1,2,3].map(()=>({c:-1,ids:[]})),up,moves:Math.round(all.length*m.mv*(window.__mvF||(mi<2?roundMv():SV.round>1?RMV[mi-2]:1))+6),max:0,done:0,hist:[],over:false};S.max=S.moves;
  go('sGame');buildDom();requestAnimationFrame(()=>{layout();updHud()});
  if(!SV.tut){SV.tut=1;save();setTimeout(rules,400)}}
 function cardHtml(c){
@@ -498,7 +539,7 @@ function layout(){const b=$('board'),W=b.clientWidth,H=b.clientHeight;if(!W||!H|
  S.cols.forEach((cl,i)=>{const x=ox+i*(cw+gap);let dn=ch*.13,upg=ch*.3;const nd=cl.filter(id=>!S.up[id]).length,nu=cl.length-nd;const need=nd*dn+Math.max(0,nu-1)*upg;if(need>avail&&need>0){const k=avail/need;dn*=k;upg*=k}
   let y=ty;cl.forEach((id,k)=>{const e=els[id];e.classList.toggle('down',!S.up[id]);e.style.opacity='1';sp(e,x,y,20+k);y+=S.up[id]?upg:dn})});
  for(const id in els){const c=C[id];if(c&&!c.pic&&(c.t==='w'||c.t==='j')){const tx=els[id].querySelector('.tx');const parts=(c.t==='j'?'Sehrli kart':c.txt).split(' ');const mx=Math.max(...parts.map(p=>p.length));tx.style.setProperty('--fs',Math.min(fs,cw*1.55/Math.max(4,mx))+'px')}}}
-function updHud(){const m=MODES[MI];$('lvName').firstChild.textContent=m.n;$('lvSub').textContent='Dövrə '+SV.round+' · '+m.d;$('mvTxt').textContent=S.moves;$('mvBox').classList.toggle('low',S.moves<=10);
+function updHud(){const m=MODES[MI];$('lvName').firstChild.textContent=m.n;$('lvSub').textContent='Dövrə '+SV.round+' · '+packOf(SV.round).n+' · '+m.d;$('mvTxt').textContent=S.moves;$('mvBox').classList.toggle('low',S.moves<=10);
  const g=$('magicN');g.textContent=SV.magic||'+';g.classList.toggle('plus',!SV.magic);const u=$('undoN'),h=$('hintN');u.textContent=SV.undo||'+';u.classList.toggle('plus',!SV.undo);h.textContent=SV.hint||'+';h.classList.toggle('plus',!SV.hint)}
 /* a group = the contiguous same-category face-up cards that reach the top of the column; it always moves together */
 function runFrom(loc,id){
@@ -584,7 +625,7 @@ function win(){S.over=true;const m=MODES[MI],f=S.moves/S.max,st=f>=.3?3:f>=.12?2
  const lap=MI===3&&SV.stage===3;if(SV.stage===MI){if(lap){SV.stage=0;SV.round++}else SV.stage=MI+1}
  tourCheck();grant(items);sfx('fan');const nx=MODES[SV.stage];
  const toHome=()=>{S=null;go('sHome')};ovCb={again:()=>{closeOv();if(lap){openChest(1,false,toHome);return}if(canPlay())startGame(SV.stage);else toHome()},home:()=>{closeOv();if(lap)openChest(1,false,toHome);else toHome()}};
- setTimeout(()=>ov(`<h2>Əla!</h2><div class="stars">${[1,2,3].map(i=>star(i<=st)).join('')}</div><p>${m.n} təmizləndi, ${S.moves} gediş artıq qaldı${left.length?'. İstifadə olunmayan sehrli kart +15 qızıla çevrildi':''}.</p>${lootHtml(items)}${lap?`<p><b>Dövrə ${SV.round-1} tamamlandı!</b> Bonus: Gümüş sandıq. Dövrə ${SV.round} yenidən Çay süfrəsindən, yeni kartlarla başlayır.</p>`:''}<button class="pri" data-a="again">${lap?'Sandığı aç':'Növbəti: '+nx.n}</button><button class="sec" data-a="home">Ana səhifə</button>`),450)}
+ setTimeout(()=>ov(`<h2>Əla!</h2><div class="stars">${[1,2,3].map(i=>star(i<=st)).join('')}</div><p>${m.n} təmizləndi, ${S.moves} gediş artıq qaldı${left.length?'. İstifadə olunmayan sehrli kart +15 qızıla çevrildi':''}.</p>${lootHtml(items)}${lap?`<p><b>Dövrə ${SV.round-1} tamamlandı!</b> Bonus: Gümüş sandıq.</p><p style="background:#fff;border:2px solid #e3cf9e;border-radius:14px;padding:10px"><b>Yeni dəstə açıldı: ${packOf(SV.round).n}</b><br><span style="font-size:13.5px">${packOf(SV.round).ids.map(i=>POOL[i][0]).slice(0,8).join(', ')}</span><br><span style="font-size:13px;color:#8e1f2b">Daha çox kart, daha az gediş.</span></p>`:''}<button class="pri" data-a="again">${lap?'Sandığı aç':'Növbəti: '+nx.n}</button><button class="sec" data-a="home">Ana səhifə</button>`),450)}
 function lose(){sfx('err');const price=100;
  ovCb={more:()=>{if(SV.coins<price)return;SV.coins-=price;save();S.moves+=10;closeOv();updHud();sfx('coin')},give:()=>{closeOv();S.over=true;const lost=loseLife();SV.stats.played++;SV.stats.streak=0;save();
    ovCb={again:()=>{closeOv();if(canPlay())startGame(MI);else{S=null;go('sHome')}},home:()=>{closeOv();S=null;go('sHome')}};
